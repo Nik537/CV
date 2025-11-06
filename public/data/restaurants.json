@@ -1,0 +1,692 @@
+[
+  {
+    "id": "restaurant-1",
+    "name": "Gostilna Pri Kovaču",
+    "address": "Ulica 78, Ljubljana",
+    "city": "Ljubljana",
+    "lat": 46.008703474272,
+    "lng": 14.54674437700504,
+    "cuisine": "Grill & Steakhouse",
+    "description": "Authentic grill & steakhouse restaurant in the heart of Ljubljana."
+  },
+  {
+    "id": "restaurant-2",
+    "name": "Restavracija Stari Grad",
+    "address": "Ulica 51, Maribor",
+    "city": "Maribor",
+    "lat": 46.50772834870977,
+    "lng": 15.695545892703961,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Maribor."
+  },
+  {
+    "id": "restaurant-3",
+    "name": "Gostilna Lectar",
+    "address": "Ulica 46, Celje",
+    "city": "Celje",
+    "lat": 46.28789742823269,
+    "lng": 15.255595489432746,
+    "cuisine": "Grill & Steakhouse",
+    "description": "Authentic grill & steakhouse restaurant in the heart of Celje."
+  },
+  {
+    "id": "restaurant-4",
+    "name": "Gostišče Krušič",
+    "address": "Ulica 22, Kranj",
+    "city": "Kranj",
+    "lat": 46.259107055805515,
+    "lng": 14.345215858032429,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Kranj."
+  },
+  {
+    "id": "restaurant-5",
+    "name": "Restavracija Topli Val",
+    "address": "Ulica 51, Koper",
+    "city": "Koper",
+    "lat": 45.54281939773783,
+    "lng": 13.76441161744931,
+    "cuisine": "Grill & Steakhouse",
+    "description": "Authentic grill & steakhouse restaurant in the heart of Koper."
+  },
+  {
+    "id": "restaurant-6",
+    "name": "Gostilna Sokol",
+    "address": "Ulica 21, Novo mesto",
+    "city": "Novo mesto",
+    "lat": 45.85092445161382,
+    "lng": 15.160112639157347,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Novo mesto."
+  },
+  {
+    "id": "restaurant-7",
+    "name": "Pri Planincu",
+    "address": "Ulica 79, Velenje",
+    "city": "Velenje",
+    "lat": 46.33719833798842,
+    "lng": 15.106703962878003,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Velenje."
+  },
+  {
+    "id": "restaurant-8",
+    "name": "Gostilna Murka",
+    "address": "Ulica 3, Nova Gorica",
+    "city": "Nova Gorica",
+    "lat": 45.99193443389311,
+    "lng": 13.626540893629238,
+    "cuisine": "Mediterranean",
+    "description": "Authentic mediterranean restaurant in the heart of Nova Gorica."
+  },
+  {
+    "id": "restaurant-9",
+    "name": "Restavracija Grad",
+    "address": "Ulica 16, Ptuj",
+    "city": "Ptuj",
+    "lat": 46.469555750142135,
+    "lng": 15.855735091784217,
+    "cuisine": "Mediterranean",
+    "description": "Authentic mediterranean restaurant in the heart of Ptuj."
+  },
+  {
+    "id": "restaurant-10",
+    "name": "Gostišče Žolnir",
+    "address": "Ulica 41, Kamnik",
+    "city": "Kamnik",
+    "lat": 46.188635062039026,
+    "lng": 14.62229983241068,
+    "cuisine": "Traditional Slovenian",
+    "description": "Authentic traditional slovenian restaurant in the heart of Kamnik."
+  },
+  {
+    "id": "restaurant-11",
+    "name": "Gostilna Dela",
+    "address": "Ulica 88, Ljubljana",
+    "city": "Ljubljana",
+    "lat": 46.085982217460916,
+    "lng": 14.54300759753242,
+    "cuisine": "Grill & Steakhouse",
+    "description": "Authentic grill & steakhouse restaurant in the heart of Ljubljana."
+  },
+  {
+    "id": "restaurant-12",
+    "name": "Pri Matetu",
+    "address": "Ulica 83, Maribor",
+    "city": "Maribor",
+    "lat": 46.526619166822066,
+    "lng": 15.66253274246784,
+    "cuisine": "Traditional Slovenian",
+    "description": "Authentic traditional slovenian restaurant in the heart of Maribor."
+  },
+  {
+    "id": "restaurant-13",
+    "name": "Gostilna Rupa",
+    "address": "Ulica 65, Celje",
+    "city": "Celje",
+    "lat": 46.23107765969138,
+    "lng": 15.24457120216673,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Celje."
+  },
+  {
+    "id": "restaurant-14",
+    "name": "Restavracija Sonce",
+    "address": "Ulica 55, Kranj",
+    "city": "Kranj",
+    "lat": 46.23531722488331,
+    "lng": 14.386042950995341,
+    "cuisine": "Seafood",
+    "description": "Authentic seafood restaurant in the heart of Kranj."
+  },
+  {
+    "id": "restaurant-15",
+    "name": "Gostilna Pri Kovaču 2",
+    "address": "Ulica 66, Koper",
+    "city": "Koper",
+    "lat": 45.53368651818985,
+    "lng": 13.68997649047043,
+    "cuisine": "Italian",
+    "description": "Authentic italian restaurant in the heart of Koper."
+  },
+  {
+    "id": "restaurant-16",
+    "name": "Restavracija Stari Grad 2",
+    "address": "Ulica 99, Novo mesto",
+    "city": "Novo mesto",
+    "lat": 45.824469693751375,
+    "lng": 15.204054711078996,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Novo mesto."
+  },
+  {
+    "id": "restaurant-17",
+    "name": "Gostilna Lectar 2",
+    "address": "Ulica 52, Velenje",
+    "city": "Velenje",
+    "lat": 46.36146434810113,
+    "lng": 15.062550428167231,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Velenje."
+  },
+  {
+    "id": "restaurant-18",
+    "name": "Gostišče Krušič 2",
+    "address": "Ulica 22, Nova Gorica",
+    "city": "Nova Gorica",
+    "lat": 45.91541348611042,
+    "lng": 13.672228368036745,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Nova Gorica."
+  },
+  {
+    "id": "restaurant-19",
+    "name": "Restavracija Topli Val 2",
+    "address": "Ulica 10, Ptuj",
+    "city": "Ptuj",
+    "lat": 46.3986520684094,
+    "lng": 15.86302779318032,
+    "cuisine": "Grill & Steakhouse",
+    "description": "Authentic grill & steakhouse restaurant in the heart of Ptuj."
+  },
+  {
+    "id": "restaurant-20",
+    "name": "Gostilna Sokol 2",
+    "address": "Ulica 59, Kamnik",
+    "city": "Kamnik",
+    "lat": 46.27041471073939,
+    "lng": 14.587619857941226,
+    "cuisine": "Seafood",
+    "description": "Authentic seafood restaurant in the heart of Kamnik."
+  },
+  {
+    "id": "restaurant-21",
+    "name": "Pri Planincu 2",
+    "address": "Ulica 15, Ljubljana",
+    "city": "Ljubljana",
+    "lat": 46.02486582944735,
+    "lng": 14.480663572796429,
+    "cuisine": "Seafood",
+    "description": "Authentic seafood restaurant in the heart of Ljubljana."
+  },
+  {
+    "id": "restaurant-22",
+    "name": "Gostilna Murka 2",
+    "address": "Ulica 15, Maribor",
+    "city": "Maribor",
+    "lat": 46.595804360809005,
+    "lng": 15.635215483842739,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Maribor."
+  },
+  {
+    "id": "restaurant-23",
+    "name": "Restavracija Grad 2",
+    "address": "Ulica 2, Celje",
+    "city": "Celje",
+    "lat": 46.26237881671191,
+    "lng": 15.245065228854942,
+    "cuisine": "Mediterranean",
+    "description": "Authentic mediterranean restaurant in the heart of Celje."
+  },
+  {
+    "id": "restaurant-24",
+    "name": "Gostišče Žolnir 2",
+    "address": "Ulica 39, Kranj",
+    "city": "Kranj",
+    "lat": 46.2051303686018,
+    "lng": 14.364842151215107,
+    "cuisine": "Seafood",
+    "description": "Authentic seafood restaurant in the heart of Kranj."
+  },
+  {
+    "id": "restaurant-25",
+    "name": "Gostilna Dela 2",
+    "address": "Ulica 60, Koper",
+    "city": "Koper",
+    "lat": 45.58704031177214,
+    "lng": 13.718676711515995,
+    "cuisine": "Grill & Steakhouse",
+    "description": "Authentic grill & steakhouse restaurant in the heart of Koper."
+  },
+  {
+    "id": "restaurant-26",
+    "name": "Pri Matetu 2",
+    "address": "Ulica 19, Novo mesto",
+    "city": "Novo mesto",
+    "lat": 45.78739128788715,
+    "lng": 15.13656370031697,
+    "cuisine": "Mediterranean",
+    "description": "Authentic mediterranean restaurant in the heart of Novo mesto."
+  },
+  {
+    "id": "restaurant-27",
+    "name": "Gostilna Rupa 2",
+    "address": "Ulica 58, Velenje",
+    "city": "Velenje",
+    "lat": 46.372370025518926,
+    "lng": 15.144774194974802,
+    "cuisine": "Traditional Slovenian",
+    "description": "Authentic traditional slovenian restaurant in the heart of Velenje."
+  },
+  {
+    "id": "restaurant-28",
+    "name": "Restavracija Sonce 2",
+    "address": "Ulica 25, Nova Gorica",
+    "city": "Nova Gorica",
+    "lat": 45.961841310326875,
+    "lng": 13.676320137168855,
+    "cuisine": "Traditional Slovenian",
+    "description": "Authentic traditional slovenian restaurant in the heart of Nova Gorica."
+  },
+  {
+    "id": "restaurant-29",
+    "name": "Gostilna Pri Kovaču 3",
+    "address": "Ulica 16, Ptuj",
+    "city": "Ptuj",
+    "lat": 46.38148838554267,
+    "lng": 15.853191702606242,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Ptuj."
+  },
+  {
+    "id": "restaurant-30",
+    "name": "Restavracija Stari Grad 3",
+    "address": "Ulica 55, Kamnik",
+    "city": "Kamnik",
+    "lat": 46.214847790864894,
+    "lng": 14.605080869929287,
+    "cuisine": "Italian",
+    "description": "Authentic italian restaurant in the heart of Kamnik."
+  },
+  {
+    "id": "restaurant-31",
+    "name": "Gostilna Lectar 3",
+    "address": "Ulica 60, Ljubljana",
+    "city": "Ljubljana",
+    "lat": 46.07630265063796,
+    "lng": 14.517157883910203,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Ljubljana."
+  },
+  {
+    "id": "restaurant-32",
+    "name": "Gostišče Krušič 3",
+    "address": "Ulica 80, Maribor",
+    "city": "Maribor",
+    "lat": 46.54247992887856,
+    "lng": 15.63043983119733,
+    "cuisine": "Traditional Slovenian",
+    "description": "Authentic traditional slovenian restaurant in the heart of Maribor."
+  },
+  {
+    "id": "restaurant-33",
+    "name": "Restavracija Topli Val 3",
+    "address": "Ulica 24, Celje",
+    "city": "Celje",
+    "lat": 46.219684728640594,
+    "lng": 15.27520640235883,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Celje."
+  },
+  {
+    "id": "restaurant-34",
+    "name": "Gostilna Sokol 3",
+    "address": "Ulica 42, Kranj",
+    "city": "Kranj",
+    "lat": 46.28173030318583,
+    "lng": 14.3141305389833,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Kranj."
+  },
+  {
+    "id": "restaurant-35",
+    "name": "Pri Planincu 3",
+    "address": "Ulica 37, Koper",
+    "city": "Koper",
+    "lat": 45.53116603570465,
+    "lng": 13.693486396637244,
+    "cuisine": "Traditional Slovenian",
+    "description": "Authentic traditional slovenian restaurant in the heart of Koper."
+  },
+  {
+    "id": "restaurant-36",
+    "name": "Gostilna Murka 3",
+    "address": "Ulica 25, Novo mesto",
+    "city": "Novo mesto",
+    "lat": 45.823420537714846,
+    "lng": 15.19920139156648,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Novo mesto."
+  },
+  {
+    "id": "restaurant-37",
+    "name": "Restavracija Grad 3",
+    "address": "Ulica 65, Velenje",
+    "city": "Velenje",
+    "lat": 46.375309530165936,
+    "lng": 15.12670851754262,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Velenje."
+  },
+  {
+    "id": "restaurant-38",
+    "name": "Gostišče Žolnir 3",
+    "address": "Ulica 87, Nova Gorica",
+    "city": "Nova Gorica",
+    "lat": 45.92025537864028,
+    "lng": 13.692530714073206,
+    "cuisine": "Seafood",
+    "description": "Authentic seafood restaurant in the heart of Nova Gorica."
+  },
+  {
+    "id": "restaurant-39",
+    "name": "Gostilna Dela 3",
+    "address": "Ulica 4, Ptuj",
+    "city": "Ptuj",
+    "lat": 46.437107995021016,
+    "lng": 15.889409727007175,
+    "cuisine": "Grill & Steakhouse",
+    "description": "Authentic grill & steakhouse restaurant in the heart of Ptuj."
+  },
+  {
+    "id": "restaurant-40",
+    "name": "Pri Matetu 3",
+    "address": "Ulica 31, Kamnik",
+    "city": "Kamnik",
+    "lat": 46.24297199031437,
+    "lng": 14.642358543361519,
+    "cuisine": "Italian",
+    "description": "Authentic italian restaurant in the heart of Kamnik."
+  },
+  {
+    "id": "restaurant-41",
+    "name": "Gostilna Rupa 3",
+    "address": "Ulica 78, Ljubljana",
+    "city": "Ljubljana",
+    "lat": 46.08032565493294,
+    "lng": 14.515255544227267,
+    "cuisine": "Grill & Steakhouse",
+    "description": "Authentic grill & steakhouse restaurant in the heart of Ljubljana."
+  },
+  {
+    "id": "restaurant-42",
+    "name": "Restavracija Sonce 3",
+    "address": "Ulica 73, Maribor",
+    "city": "Maribor",
+    "lat": 46.54976757026821,
+    "lng": 15.64972233173808,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Maribor."
+  },
+  {
+    "id": "restaurant-43",
+    "name": "Gostilna Pri Kovaču 4",
+    "address": "Ulica 49, Celje",
+    "city": "Celje",
+    "lat": 46.213217435885916,
+    "lng": 15.268536171501074,
+    "cuisine": "Grill & Steakhouse",
+    "description": "Authentic grill & steakhouse restaurant in the heart of Celje."
+  },
+  {
+    "id": "restaurant-44",
+    "name": "Restavracija Stari Grad 4",
+    "address": "Ulica 41, Kranj",
+    "city": "Kranj",
+    "lat": 46.200320523689975,
+    "lng": 14.333444789255202,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Kranj."
+  },
+  {
+    "id": "restaurant-45",
+    "name": "Gostilna Lectar 4",
+    "address": "Ulica 37, Koper",
+    "city": "Koper",
+    "lat": 45.591426310254604,
+    "lng": 13.700247216710633,
+    "cuisine": "Seafood",
+    "description": "Authentic seafood restaurant in the heart of Koper."
+  },
+  {
+    "id": "restaurant-46",
+    "name": "Gostišče Krušič 4",
+    "address": "Ulica 26, Novo mesto",
+    "city": "Novo mesto",
+    "lat": 45.81358565814781,
+    "lng": 15.126902854747781,
+    "cuisine": "Italian",
+    "description": "Authentic italian restaurant in the heart of Novo mesto."
+  },
+  {
+    "id": "restaurant-47",
+    "name": "Restavracija Topli Val 4",
+    "address": "Ulica 79, Velenje",
+    "city": "Velenje",
+    "lat": 46.38198481302255,
+    "lng": 15.108987899363989,
+    "cuisine": "Grill & Steakhouse",
+    "description": "Authentic grill & steakhouse restaurant in the heart of Velenje."
+  },
+  {
+    "id": "restaurant-48",
+    "name": "Gostilna Sokol 4",
+    "address": "Ulica 50, Nova Gorica",
+    "city": "Nova Gorica",
+    "lat": 45.96092069644844,
+    "lng": 13.663753807178004,
+    "cuisine": "Traditional Slovenian",
+    "description": "Authentic traditional slovenian restaurant in the heart of Nova Gorica."
+  },
+  {
+    "id": "restaurant-49",
+    "name": "Pri Planincu 4",
+    "address": "Ulica 85, Ptuj",
+    "city": "Ptuj",
+    "lat": 46.464565955241206,
+    "lng": 15.864628699518136,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Ptuj."
+  },
+  {
+    "id": "restaurant-50",
+    "name": "Gostilna Murka 4",
+    "address": "Ulica 61, Kamnik",
+    "city": "Kamnik",
+    "lat": 46.22022264753855,
+    "lng": 14.653075003120485,
+    "cuisine": "Italian",
+    "description": "Authentic italian restaurant in the heart of Kamnik."
+  },
+  {
+    "id": "restaurant-51",
+    "name": "Restavracija Grad 4",
+    "address": "Ulica 31, Ljubljana",
+    "city": "Ljubljana",
+    "lat": 46.04014635345736,
+    "lng": 14.50548807258835,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Ljubljana."
+  },
+  {
+    "id": "restaurant-52",
+    "name": "Gostišče Žolnir 4",
+    "address": "Ulica 83, Maribor",
+    "city": "Maribor",
+    "lat": 46.552265230287,
+    "lng": 15.681444264218523,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Maribor."
+  },
+  {
+    "id": "restaurant-53",
+    "name": "Gostilna Dela 4",
+    "address": "Ulica 54, Celje",
+    "city": "Celje",
+    "lat": 46.23736432301186,
+    "lng": 15.279395606817975,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Celje."
+  },
+  {
+    "id": "restaurant-54",
+    "name": "Pri Matetu 4",
+    "address": "Ulica 74, Kranj",
+    "city": "Kranj",
+    "lat": 46.24321573853452,
+    "lng": 14.355039514019575,
+    "cuisine": "Italian",
+    "description": "Authentic italian restaurant in the heart of Kranj."
+  },
+  {
+    "id": "restaurant-55",
+    "name": "Gostilna Rupa 4",
+    "address": "Ulica 54, Koper",
+    "city": "Koper",
+    "lat": 45.5405680016146,
+    "lng": 13.689049834340063,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Koper."
+  },
+  {
+    "id": "restaurant-56",
+    "name": "Restavracija Sonce 4",
+    "address": "Ulica 90, Novo mesto",
+    "city": "Novo mesto",
+    "lat": 45.82925127987846,
+    "lng": 15.141137788671292,
+    "cuisine": "Italian",
+    "description": "Authentic italian restaurant in the heart of Novo mesto."
+  },
+  {
+    "id": "restaurant-57",
+    "name": "Gostilna Pri Kovaču 5",
+    "address": "Ulica 84, Velenje",
+    "city": "Velenje",
+    "lat": 46.390664539515186,
+    "lng": 15.118244280490552,
+    "cuisine": "Grill & Steakhouse",
+    "description": "Authentic grill & steakhouse restaurant in the heart of Velenje."
+  },
+  {
+    "id": "restaurant-58",
+    "name": "Restavracija Stari Grad 5",
+    "address": "Ulica 100, Nova Gorica",
+    "city": "Nova Gorica",
+    "lat": 45.959699727633655,
+    "lng": 13.668118682595516,
+    "cuisine": "Italian",
+    "description": "Authentic italian restaurant in the heart of Nova Gorica."
+  },
+  {
+    "id": "restaurant-59",
+    "name": "Gostilna Lectar 5",
+    "address": "Ulica 55, Ptuj",
+    "city": "Ptuj",
+    "lat": 46.376121526939365,
+    "lng": 15.820320876887214,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Ptuj."
+  },
+  {
+    "id": "restaurant-60",
+    "name": "Gostišče Krušič 5",
+    "address": "Ulica 60, Kamnik",
+    "city": "Kamnik",
+    "lat": 46.20867248069556,
+    "lng": 14.591090635284784,
+    "cuisine": "Italian",
+    "description": "Authentic italian restaurant in the heart of Kamnik."
+  },
+  {
+    "id": "restaurant-61",
+    "name": "Restavracija Topli Val 5",
+    "address": "Ulica 71, Ljubljana",
+    "city": "Ljubljana",
+    "lat": 46.009910100104086,
+    "lng": 14.545953062401171,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Ljubljana."
+  },
+  {
+    "id": "restaurant-62",
+    "name": "Gostilna Sokol 5",
+    "address": "Ulica 40, Maribor",
+    "city": "Maribor",
+    "lat": 46.56870580911478,
+    "lng": 15.655411305689029,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Maribor."
+  },
+  {
+    "id": "restaurant-63",
+    "name": "Pri Planincu 5",
+    "address": "Ulica 35, Celje",
+    "city": "Celje",
+    "lat": 46.22911888688393,
+    "lng": 15.228484172982196,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Celje."
+  },
+  {
+    "id": "restaurant-64",
+    "name": "Gostilna Murka 5",
+    "address": "Ulica 90, Kranj",
+    "city": "Kranj",
+    "lat": 46.248086889420144,
+    "lng": 14.356295263181456,
+    "cuisine": "Modern European",
+    "description": "Authentic modern european restaurant in the heart of Kranj."
+  },
+  {
+    "id": "restaurant-65",
+    "name": "Restavracija Grad 5",
+    "address": "Ulica 19, Koper",
+    "city": "Koper",
+    "lat": 45.5136106297249,
+    "lng": 13.758106312849888,
+    "cuisine": "Mediterranean",
+    "description": "Authentic mediterranean restaurant in the heart of Koper."
+  },
+  {
+    "id": "restaurant-66",
+    "name": "Gostišče Žolnir 5",
+    "address": "Ulica 80, Novo mesto",
+    "city": "Novo mesto",
+    "lat": 45.797792706604305,
+    "lng": 15.208702191455748,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Novo mesto."
+  },
+  {
+    "id": "restaurant-67",
+    "name": "Gostilna Dela 5",
+    "address": "Ulica 98, Velenje",
+    "city": "Velenje",
+    "lat": 46.31342119376809,
+    "lng": 15.133955891960282,
+    "cuisine": "Farm-to-table",
+    "description": "Authentic farm-to-table restaurant in the heart of Velenje."
+  },
+  {
+    "id": "restaurant-68",
+    "name": "Pri Matetu 5",
+    "address": "Ulica 1, Nova Gorica",
+    "city": "Nova Gorica",
+    "lat": 45.998093055675376,
+    "lng": 13.652751892402545,
+    "cuisine": "Seafood",
+    "description": "Authentic seafood restaurant in the heart of Nova Gorica."
+  },
+  {
+    "id": "restaurant-69",
+    "name": "Gostilna Rupa 5",
+    "address": "Ulica 56, Ptuj",
+    "city": "Ptuj",
+    "lat": 46.39360838722533,
+    "lng": 15.880410974409472,
+    "cuisine": "Traditional Slovenian",
+    "description": "Authentic traditional slovenian restaurant in the heart of Ptuj."
+  }
+]
